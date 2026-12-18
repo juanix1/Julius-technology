@@ -1,6 +1,6 @@
 // Add the restaurant's real WhatsApp number here before enabling customer orders.
 // Use country code only, without +, spaces or leading zero (Kenya: 2547XXXXXXXX).
-const WHATSAPP_NUMBER = "";
+const WHATSAPP_NUMBER = "254758543572";
 
 const dishes = [
  {id:1,name:"Nyama Choma",title:"Nyama<br><em>Choma.</em>",category:"Kenyan",price:1250,description:"Fire-kissed, slow-grilled and made for sharing. A Kenyan classic, served the Asili way.",image:"https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=88",tag:"THE KENYAN CLASSIC"},
