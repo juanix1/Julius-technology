@@ -20,7 +20,8 @@ function setSlide(index){
  setTimeout(()=>{$("dishNumber").textContent=String(dish.id).padStart(2,"0")+" / ASILI SIGNATURE";$("dishTitle").innerHTML=dish.title;$("dishDescription").textContent=dish.description;$("dishPrice").textContent=money(dish.price);$("captionNumber").textContent=String(dish.id).padStart(2,"0");image.src=dish.image;image.alt=dish.name;image.onload=()=>{image.classList.remove("switching");image.style.animation="none";void image.offsetWidth;image.style.animation="";};$("slideProgress").style.width=((activeSlide+1)/dishes.length*100)+"%";},220);
 }
 function restartTimer(){clearInterval(slideTimer);if(!slidesPaused)slideTimer=setInterval(()=>setSlide(activeSlide+1),6500);}
-function updateSlidePause(){const button=$("pauseSlides");button.textContent=slidesPaused?"Play":"Pause";button.setAttribute("aria-label",slidesPaused?"Play automatic slideshow":"Pause automatic slideshow");button.setAttribute("aria-pressed",String(slidesPaused));}\n$("pauseSlides").addEventListener("click",()=>{slidesPaused=!slidesPaused;updateSlidePause();restartTimer();});
+function updateSlidePause(){const button=$("pauseSlides");button.textContent=slidesPaused?"Play":"Pause";button.setAttribute("aria-label",slidesPaused?"Play automatic slideshow":"Pause automatic slideshow");button.setAttribute("aria-pressed",String(slidesPaused));}
+$("pauseSlides").addEventListener("click",()=>{slidesPaused=!slidesPaused;updateSlidePause();restartTimer();});
 $("prevSlide").addEventListener("click",()=>{setSlide(activeSlide-1);restartTimer();});
 $("nextSlide").addEventListener("click",()=>{setSlide(activeSlide+1);restartTimer();});
 function renderMenu(){
